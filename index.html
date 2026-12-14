@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050805">
+  <title>DARK VISION — SEE THE FUTURE</title>
+  <style>
+    :root { color-scheme: dark; --green: #39ff14; --bg: #050805; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(ellipse at top, #102010 0, var(--bg) 55%);
+      color: #f3fff0; min-height: 100vh;
+    }
+    header { text-align: center; padding: 38px 16px 24px; }
+    header img { width: min(190px, 55vw); height: auto; object-fit: contain; }
+    h1 { margin: 12px 0 4px; color: var(--green); letter-spacing: .16em; }
+    .tagline { margin: 0; letter-spacing: .28em; font-size: .85rem; }
+    main { width: min(1100px, 92vw); margin: 0 auto 50px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+    .card { background: #0c120c; border: 1px solid #245c1c; border-radius: 14px; padding: 12px; }
+    .card img { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 9px; background: #111; }
+    .card h2 { font-size: 1rem; margin: 12px 0; }
+    a.download { display: inline-block; padding: 10px 14px; color: #071006; background: var(--green); border-radius: 8px; text-decoration: none; font-weight: bold; }
+    .note { color: #a9b8a5; text-align: center; font-size: .88rem; margin: 28px 0; }
+    footer { text-align: center; color: #83917e; padding: 20px; font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/logo-dark-vision.png" alt="Logo DARK VISION"
+         onerror="this.style.display='none'">
+    <h1>DARK VISION</h1>
+    <p class="tagline">SEE THE FUTURE</p>
+  </header>
+  <main>
+    <section class="grid" aria-label="Fondos de pantalla">
+      <article class="card">
+        <img src="assets/wallpaper-01.png" alt="Fondo gaming"
+             onerror="this.alt='Añade assets/wallpaper-01.png para mostrar este fondo'">
+        <h2>Fondo 01</h2>
+        <a class="download" href="assets/wallpaper-01.png" download>Descargar</a>
+      </article>
+      <article class="card">
+        <img src="assets/wallpaper-02.png" alt="Fondo navideño"
+             onerror="this.alt='Añade assets/wallpaper-02.png para mostrar este fondo'">
+        <h2>Fondo 02</h2>
+        <a class="download" href="assets/wallpaper-02.png" download>Descargar</a>
+      </article>
+      <article class="card">
+        <img src="assets/wallpaper-03.png" alt="Fondo toro"
+             onerror="this.alt='Añade assets/wallpaper-03.png para mostrar este fondo'">
+        <h2>Fondo 03</h2>
+        <a class="download" href="assets/wallpaper-03.png" download>Descargar</a>
+      </article>
+      <article class="card">
+        <img src="assets/wallpaper-04.png" alt="Fondo perro"
+             onerror="this.alt='Añade assets/wallpaper-04.png para mostrar este fondo'">
+        <h2>Fondo 04</h2>
+        <a class="download" href="assets/wallpaper-04.png" download>Descargar</a>
+      </article>
+      <article class="card">
+        <img src="assets/wallpaper-05.png" alt="Fondo dragón"
+             onerror="this.alt='Añade assets/wallpaper-05.png para mostrar este fondo'">
+        <h2>Fondo 05</h2>
+        <a class="download" href="assets/wallpaper-05.png" download>Descargar</a>
+      </article>
+    </section>
+    <p class="note">Los fondos y el logo se cargan desde la carpeta «assets». Esta primera versión es una galería pública; todavía no incluye un panel de administración compartido.</p>
+  </main>
+  <footer>© DARK VISION · SEE THE FUTURE</footer>
+</body>
+</html>
