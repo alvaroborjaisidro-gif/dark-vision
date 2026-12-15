@@ -1,0 +1,18 @@
+{
+  "name": "DARK VISION",
+  "short_name": "DARK VISION",
+  "description": "DARK VISION - SEE THE FUTURE. Fondos de pantalla exclusivos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#39FF14",
+  "icons": [
+    {
+      "src": "./assets/logo-dark-vision.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
